@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>CCM</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <strong>CCM</strong>
+    <span id="usage" title="Tokens used this session (prompt / completion / total)">0 / 0 / 0</span>
+    <button id="theme-btn" title="Toggle light/dark">☾</button>
+    <button id="clear-btn" title="Clear conversation">Clear</button>
+    <a href="options.html" target="_blank">Options</a>
+  </header>
+  <main id="log"></main>
+  <footer>
+    <textarea id="input" rows="3" placeholder="Tell the agent what to do on this page…"></textarea>
+    <button id="send-btn">Send</button>
+  </footer>
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
